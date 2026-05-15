@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/industrial_black">
+
+    <LinearLayout
+        android:id="@+id/performance_card_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PERFORMANCE CARD"
+            style="@style/Widget.KabaddiArena.Header" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardBackgroundColor="@color/industrial_dark_gray"
+            app:cardCornerRadius="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tv_match_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Player vs Team"
+                    android:textColor="@color/industrial_yellow"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_match_date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="May 9, 2026"
+                    android:textColor="@color/industrial_light_gray" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="16dp"
+                    android:background="@color/industrial_yellow" />
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Total Points"
+                        android:textColor="@color/white" />
+                    <TextView
+                        android:id="@+id/tv_stat_total_points"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="45"
+                        android:layout_gravity="end"
+                        android:textColor="@color/industrial_yellow"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Raid Success %"
+                        android:textColor="@color/white" />
+                    <TextView
+                        android:id="@+id/tv_stat_raid_percent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="72%"
+                        android:layout_gravity="end"
+                        android:textColor="@color/industrial_yellow" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tackle Success %"
+                        android:textColor="@color/white" />
+                    <TextView
+                        android:id="@+id/tv_stat_tackle_percent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="65%"
+                        android:layout_gravity="end"
+                        android:textColor="@color/industrial_yellow" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Touch Points"
+                        android:textColor="@color/white" />
+                    <TextView
+                        android:id="@+id/tv_stat_touch_points"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="12"
+                        android:layout_gravity="end"
+                        android:textColor="@color/industrial_yellow" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Bonus Points"
+                        android:textColor="@color/white" />
+                    <TextView
+                        android:id="@+id/tv_stat_bonus_points"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:layout_gravity="end"
+                        android:textColor="@color/industrial_yellow" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Super Tackles"
+                        android:textColor="@color/white" />
+                    <TextView
+                        android:id="@+id/tv_stat_super_tackles"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2"
+                        android:layout_gravity="end"
+                        android:textColor="@color/industrial_yellow" />
+
+                </GridLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/btn_save_video"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="24dp"
+            android:text="📹 SAVE BEST CLIP"
+            android:backgroundTint="@color/industrial_dark_gray"
+            android:textColor="@color/industrial_yellow"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btn_share"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:text="SHARE AS IMAGE"
+            style="@style/Widget.KabaddiArena.Button.Yellow" />
+
+        <Button
+            android:id="@+id/btn_view_heatmap"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:text="VIEW HEATMAP"
+            android:backgroundTint="@color/industrial_dark_gray"
+            android:textColor="@color/industrial_yellow" />
+
+        <Button
+            android:id="@+id/btn_ai_coach"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:text="🤖 AI PERFORMANCE COACH"
+            android:backgroundTint="@color/industrial_yellow"
+            android:textColor="@color/industrial_black"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_delete_match"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:text="DELETE MATCH"
+            android:backgroundTint="@color/fail_red"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

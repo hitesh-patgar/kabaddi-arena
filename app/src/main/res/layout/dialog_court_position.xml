@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/industrial_black">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tap on the court where the event happened"
+        android:textColor="@color/industrial_yellow"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <com.kabaddi.arena.TouchableCourtView
+        android:id="@+id/touchable_court"
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        android:background="@color/industrial_dark_gray" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="💡 This helps create accurate heatmap visualization"
+        android:textColor="@color/industrial_light_gray"
+        android:textSize="12sp"
+        android:gravity="center" />
+
+</LinearLayout>

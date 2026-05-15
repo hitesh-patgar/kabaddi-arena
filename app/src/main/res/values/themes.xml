@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.KabaddiArena" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/industrial_yellow</item>
+        <item name="colorPrimaryVariant">@color/industrial_black</item>
+        <item name="colorOnPrimary">@color/industrial_black</item>
+        <item name="colorSecondary">@color/industrial_black</item>
+        <item name="colorSecondaryVariant">@color/industrial_black</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/industrial_black</item>
+    </style>
+
+    <style name="ToolbarTheme" parent="ThemeOverlay.MaterialComponents.Dark.ActionBar">
+        <item name="colorControlNormal">@color/industrial_yellow</item>
+        <item name="android:textColorPrimary">@color/industrial_yellow</item>
+    </style>
+
+    <style name="Widget.KabaddiArena.Button.Yellow" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/industrial_yellow</item>
+        <item name="android:textColor">@color/industrial_black</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">4dp</item>
+    </style>
+
+    <style name="Widget.KabaddiArena.Header" parent="Widget.MaterialComponents.TextView">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/industrial_yellow</item>
+        <item name="android:background">@color/industrial_black</item>
+        <item name="android:padding">16dp</item>
+    </style>
+</resources>

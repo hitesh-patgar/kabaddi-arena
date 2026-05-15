@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/matchHistoryFragment">
+
+    <fragment
+        android:id="@+id/matchHistoryFragment"
+        android:name="com.kabaddi.arena.MatchHistoryFragment"
+        android:label="Match History"
+        tools:layout="@layout/fragment_match_history">
+        <action
+            android:id="@+id/action_matchHistoryFragment_to_performanceCardFragment"
+            app:destination="@id/performanceCardFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/matchSetupFragment"
+        android:name="com.kabaddi.arena.MatchSetupFragment"
+        android:label="New Match"
+        tools:layout="@layout/fragment_match_setup">
+        <action
+            android:id="@+id/action_matchSetupFragment_to_liveLoggerFragment"
+            app:destination="@id/liveLoggerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/liveLoggerFragment"
+        android:name="com.kabaddi.arena.LiveLoggerFragment"
+        android:label="Live Match"
+        tools:layout="@layout/fragment_live_logger">
+        <argument
+            android:name="matchId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_liveLoggerFragment_to_performanceCardFragment"
+            app:destination="@id/performanceCardFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/performanceCardFragment"
+        android:name="com.kabaddi.arena.PerformanceCardFragment"
+        android:label="Performance Card"
+        tools:layout="@layout/fragment_performance_card">
+        <argument
+            android:name="matchId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_performanceCardFragment_to_heatmapFragment"
+            app:destination="@id/heatmapFragment" />
+        <action
+            android:id="@+id/action_performanceCardFragment_to_AICoachFragment"
+            app:destination="@id/AICoachFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/heatmapFragment"
+        android:name="com.kabaddi.arena.HeatmapFragment"
+        android:label="Heatmap"
+        tools:layout="@layout/fragment_heatmap">
+        <argument
+            android:name="matchId"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/AICoachFragment"
+        android:name="com.kabaddi.arena.AICoachFragment"
+        android:label="AI Coach"
+        tools:layout="@layout/fragment_ai_coach">
+        <argument
+            android:name="matchId"
+            app:argType="integer" />
+    </fragment>
+
+</navigation>
